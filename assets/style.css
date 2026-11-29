@@ -338,7 +338,19 @@ a {
   padding: 1.6rem clamp(1.25rem, 3vw, 2.2rem);
 }
 
+.trailer-collection {
+  scroll-margin-top: 6rem;
+}
+
+.trailer-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
 .trailer-section {
+  display: flex;
+  flex-direction: column;
   min-width: 0;
   overflow: hidden;
   background: var(--surface);
@@ -348,6 +360,7 @@ a {
 }
 
 .trailer-heading {
+  flex: 1;
   padding: 1.4rem clamp(1.25rem, 3vw, 2.2rem) 1.15rem;
 }
 
@@ -838,8 +851,13 @@ a {
 }
 
 @media (max-width: 720px) {
+  .trailer-collection,
   .trailer-section {
     scroll-margin-top: 11rem;
+  }
+
+  .trailer-grid {
+    grid-template-columns: 1fr;
   }
 
   .episode-card {
