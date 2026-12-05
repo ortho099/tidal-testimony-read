@@ -2,15 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://ortho099.github.io/tidal-testimony-read/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ortho099.github.io/tidal-testimony-read/zh-hans/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ortho099.github.io/tidal-testimony-read/en/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-05</lastmod>
   </url>
   <url>
     <loc>https://ortho099.github.io/tidal-testimony-read/episodes/rain-seal/</loc>
@@ -35,5 +35,17 @@
   <url>
     <loc>https://ortho099.github.io/tidal-testimony-read/episodes/joint-audit/en/</loc>
     <lastmod>2026-11-27</lastmod>
+  </url>
+  <url>
+    <loc>https://ortho099.github.io/tidal-testimony-read/episodes/empty-warehouse/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://ortho099.github.io/tidal-testimony-read/episodes/empty-warehouse/zh-hans/</loc>
+    <lastmod>2026-12-05</lastmod>
+  </url>
+  <url>
+    <loc>https://ortho099.github.io/tidal-testimony-read/episodes/empty-warehouse/en/</loc>
+    <lastmod>2026-12-05</lastmod>
   </url>
 </urlset>

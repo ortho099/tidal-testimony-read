@@ -29,6 +29,20 @@
         "zh-Hans": "/tidal-testimony-read/episodes/joint-audit/zh-hans/",
         "en": "/tidal-testimony-read/episodes/joint-audit/en/"
       }
+    },
+    {
+      "number": 3,
+      "season": 1,
+      "slug": "empty-warehouse",
+      "published": "2026-12-05",
+      "locationTag": "香港・西環碼頭／上環",
+      "title": "西環碼頭的空倉",
+      "summary": "霧氣深處的電單車引擎聲迫近西環舊四號倉，沈知微與陸沉舟被困進塵封七年的鋼鐵貨架之間；碎玻璃從半空墜落的一瞬，這個嘴上只談封存死線的男人本能地替她擋住了身後——而更令人不安的，是他在燈下解開衣領時露出的那道舊疤。",
+      "urls": {
+        "zh-Hant": "/tidal-testimony-read/episodes/empty-warehouse/",
+        "zh-Hans": "/tidal-testimony-read/episodes/empty-warehouse/zh-hans/",
+        "en": "/tidal-testimony-read/episodes/empty-warehouse/en/"
+      }
     }
   ]
 }
