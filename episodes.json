@@ -43,6 +43,20 @@
         "zh-Hans": "/tidal-testimony-read/episodes/empty-warehouse/zh-hans/",
         "en": "/tidal-testimony-read/episodes/empty-warehouse/en/"
       }
+    },
+    {
+      "number": 4,
+      "season": 1,
+      "slug": "prosecutor-warning",
+      "published": "2026-12-11",
+      "locationTag": "香港・上環／中環",
+      "title": "周學長的警告",
+      "summary": "紐約總部的「七日清零令」步步緊逼，周敘白清晨帶著名正言順的警告走進上環事務所，勸她遠離華爾街禿鷹；面對兩端各執一詞的善意與冷酷，沈知微不動聲色放出兩條真假參半的線索——卻在翻開那份最無情的清盤附表時，看見了意料之外的去路。",
+      "urls": {
+        "zh-Hant": "/tidal-testimony-read/episodes/prosecutor-warning/",
+        "zh-Hans": "/tidal-testimony-read/episodes/prosecutor-warning/zh-hans/",
+        "en": "/tidal-testimony-read/episodes/prosecutor-warning/en/"
+      }
     }
   ]
 }
