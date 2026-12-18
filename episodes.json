@@ -57,6 +57,20 @@
         "zh-Hans": "/tidal-testimony-read/episodes/prosecutor-warning/zh-hans/",
         "en": "/tidal-testimony-read/episodes/prosecutor-warning/en/"
       }
+    },
+    {
+      "number": 5,
+      "season": 1,
+      "slug": "vault-0714",
+      "published": "2026-12-18",
+      "locationTag": "香港・中環／銅鑼灣",
+      "title": "#0714 的保管箱",
+      "summary": "清晨的法定四小時窗口開啟，沈知微持黃銅鑰匙獨自踏入中環已停業銀行的地下保管室；當塵封七年的保險箱被抽出，箱底靜候的線索卻把香港的謎團直接引向另一座城市。離港前夜的銅鑼灣高空酒吧裡，兩人在杯影與夜色之間第一次卸下幾分公事的防備。",
+      "urls": {
+        "zh-Hant": "/tidal-testimony-read/episodes/vault-0714/",
+        "zh-Hans": "/tidal-testimony-read/episodes/vault-0714/zh-hans/",
+        "en": "/tidal-testimony-read/episodes/vault-0714/en/"
+      }
     }
   ]
 }
