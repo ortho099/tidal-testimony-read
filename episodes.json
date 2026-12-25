@@ -71,6 +71,20 @@
         "zh-Hans": "/tidal-testimony-read/episodes/vault-0714/zh-hans/",
         "en": "/tidal-testimony-read/episodes/vault-0714/en/"
       }
+    },
+    {
+      "number": 6,
+      "season": 1,
+      "slug": "harbour-tunnel",
+      "published": "2026-12-25",
+      "locationTag": "香港・紅磡海底隧道／赤鱲角機場",
+      "title": "過海隧道的逆行",
+      "summary": "午夜緊急撤權動議逼近，沈知微攜帶唯一留存的原始線索趕在中午前經紅磡海底隧道直赴機場；幽長潮濕的海底管道內，前後夾擊的無牌黑車剛逼停她的座駕，另一道刺目遠光卻逆向切斷整條行車線——當陸沉舟在眾目睽睽之下親手奪走她懷中證物並宣布終止授權，這場香港篇的最後一局才剛翻出真正的底牌。",
+      "urls": {
+        "zh-Hant": "/tidal-testimony-read/episodes/harbour-tunnel/",
+        "zh-Hans": "/tidal-testimony-read/episodes/harbour-tunnel/zh-hans/",
+        "en": "/tidal-testimony-read/episodes/harbour-tunnel/en/"
+      }
     }
   ]
 }
